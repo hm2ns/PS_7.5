@@ -1,0 +1,17 @@
+/files/logs
+/data/main/user
+/data/club
+PEERSUPPORTSYNC.ffs_gui
+/dataserver/__pycache__
+/squareandmesserver/__pycache__
+/squareandmesserver/base
+/dataserver/base
+sync.ffs_db
+/data/clubs
+/data/joinment/club
+/data/joinment/datas
+/data/joinment/student
+dataserver/base/activities.json
+/squareandmesserver/backup
+.stignore
+.stfolder/syncthing-folder-dd1cd3.txt
